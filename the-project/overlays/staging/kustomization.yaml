@@ -25,13 +25,13 @@ patches:
 images:
 - name: alirezamor2021/broadcaster
   newName: europe-north1-docker.pkg.dev/devops-513709/my-repository/broadcaster
-  newTag: main-3b06a58c312658ab88f8c2723e2fe1e3709c5310
+  newTag: main-0f4ead6b7a88517ebf6b2379c70ee0c19198fe4f
 - name: alirezamor2021/todo-app
   newName: europe-north1-docker.pkg.dev/devops-513709/my-repository/todo-app
-  newTag: main-3b06a58c312658ab88f8c2723e2fe1e3709c5310
+  newTag: main-0f4ead6b7a88517ebf6b2379c70ee0c19198fe4f
 - name: alirezamor2021/todo-backend
   newName: europe-north1-docker.pkg.dev/devops-513709/my-repository/todo-backend
-  newTag: main-3b06a58c312658ab88f8c2723e2fe1e3709c5310
+  newTag: main-0f4ead6b7a88517ebf6b2379c70ee0c19198fe4f
 - name: alirezamor2021/wiki-todo-cronjob
   newName: europe-north1-docker.pkg.dev/devops-513709/my-repository/wiki-todo-cronjob
-  newTag: main-3b06a58c312658ab88f8c2723e2fe1e3709c5310
+  newTag: main-0f4ead6b7a88517ebf6b2379c70ee0c19198fe4f
