@@ -1,0 +1,27 @@
+# Argo CD Application for the todo project, production environment.
+# Syncs the-project/overlays/production of this repository to the "production" namespace.
+# Deployed on every pushed git tag of devops-course: its workflow builds the images and
+# commits their tags to that overlay's kustomization.yaml in this repository.
+# Forwards broadcaster messages to the webhook and backs the database up daily.
+#
+# Secrets are applied by hand, outside Argo CD (see README.md).
+#
+#   kubectl apply -f argocd/the-project-production.yaml
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: the-project-production
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/alirezamor2021/devops-course-config.git
+    targetRevision: main
+    path: the-project/overlays/production
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: production
+  syncPolicy:
+    automated:
+      prune: true      # delete resources removed from Git
+      selfHeal: true   # undo manual changes made in the cluster
