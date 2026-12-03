@@ -9,13 +9,13 @@ resources:
 images:
 - name: alirezamor2021/broadcaster
   newName: europe-north1-docker.pkg.dev/devops-513709/my-repository/broadcaster
-  newTag: 5.3-f0cdc3ecd3d3d15c22a5098af4c45953115d2291
+  newTag: 5.4-db2045b06347c77975b4b1c3d5e68557501cd6ec
 - name: alirezamor2021/todo-app
   newName: europe-north1-docker.pkg.dev/devops-513709/my-repository/todo-app
-  newTag: 5.3-f0cdc3ecd3d3d15c22a5098af4c45953115d2291
+  newTag: 5.4-db2045b06347c77975b4b1c3d5e68557501cd6ec
 - name: alirezamor2021/todo-backend
   newName: europe-north1-docker.pkg.dev/devops-513709/my-repository/todo-backend
-  newTag: 5.3-f0cdc3ecd3d3d15c22a5098af4c45953115d2291
+  newTag: 5.4-db2045b06347c77975b4b1c3d5e68557501cd6ec
 - name: alirezamor2021/wiki-todo-cronjob
   newName: europe-north1-docker.pkg.dev/devops-513709/my-repository/wiki-todo-cronjob
-  newTag: 5.3-f0cdc3ecd3d3d15c22a5098af4c45953115d2291
+  newTag: 5.4-db2045b06347c77975b4b1c3d5e68557501cd6ec
